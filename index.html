@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edinei Luís | Hipertrofia & Performance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #FF0000; /* Vermelho Elétrico */
+            --bg-dark: #0A0A0A; /* Preto Profundo */
+            --bg-card: #161616; /* Cinza Escuro Card */
+            --text-light: #F5F5F5;
+            --text-dim: #A0A0A0;
+            --accent-gradient: linear-gradient(135deg, #FF0000 0%, #8B0000 100%);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background-color: var(--bg-dark); color: var(--text-light); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Bebas Neue', sans-serif; letter-spacing: 1px; }
+
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .btn { display: inline-block; padding: 18px 40px; background: var(--accent-gradient); color: white; text-decoration: none; font-weight: 700; border-radius: 5px; text-transform: uppercase; transition: transform 0.3s, box-shadow 0.3s; border: none; cursor: pointer; font-size: 1.1rem; }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255, 0, 0, 0.3); }
+
+        /* HERO SECTION */
+        header { height: 100vh; display: flex; align-items: center; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('foto_hero_principal.jpg') center/cover no-repeat; }
+        .hero-content { max-width: 800px; }
+        .hero-content h1 { font-size: clamp(3rem, 10vw, 5rem); line-height: 1; margin-bottom: 20px; color: var(--text-light); }
+        .hero-content h1 span { color: var(--primary); }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 30px; color: var(--text-dim); text-transform: uppercase; letter-spacing: 2px; }
+
+        /* METODO SECTION */
+        .metodo { padding: 100px 0; background: var(--bg-dark); }
+        .section-title { text-align: center; margin-bottom: 60px; }
+        .section-title h2 { font-size: 3rem; margin-bottom: 10px; }
+        .section-title div { width: 60px; height: 4px; background: var(--primary); margin: 0 auto; }
+        
+        .grid-metodo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+        .card-metodo { background: var(--bg-card); padding: 30px; border-radius: 10px; border-bottom: 3px solid transparent; transition: 0.3s; }
+        .card-metodo:hover { border-color: var(--primary); transform: translateY(-10px); }
+        .card-metodo h3 { font-size: 1.8rem; color: var(--primary); margin-bottom: 15px; }
+
+        /* SOBRE SECTION */
+        .sobre { padding: 100px 0; background: var(--bg-card); }
+        .sobre-flex { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .sobre-img { flex: 1; min-width: 300px; border: 10px solid var(--primary); }
+        .sobre-text { flex: 1.5; min-width: 300px; }
+        .sobre-text p { margin-bottom: 20px; color: var(--text-dim); }
+
+        /* PLANOS SECTION */
+        .planos { padding: 100px 0; }
+        .grid-planos { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .plano-card { background: var(--bg-card); padding: 40px; border-radius: 15px; text-align: center; position: relative; border: 1px solid #333; }
+        .plano-card.destaque { border: 2px solid var(--primary); transform: scale(1.05); z-index: 2; }
+        .plano-card h3 { font-size: 2.5rem; margin-bottom: 20px; }
+        .price { font-size: 3rem; font-weight: 900; margin: 20px 0; color: var(--primary); }
+        .price span { font-size: 1rem; color: var(--text-dim); }
+        .plano-list { list-style: none; margin-bottom: 30px; text-align: left; }
+        .plano-list li { margin-bottom: 10px; color: var(--text-dim); display: flex; align-items: center; }
+        .plano-list li::before { content: '✔'; color: var(--primary); margin-right: 10px; font-weight: bold; }
+
+        /* FOOTER */
+        footer { padding: 50px 0; background: #000; text-align: center; border-top: 1px solid #222; }
+        .social-links { margin-bottom: 20px; }
+        .social-links a { color: var(--text-light); text-decoration: none; margin: 0 15px; font-size: 1.2rem; }
+        .social-links a:hover { color: var(--primary); }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 3.5rem; }
+            .plano-card.destaque { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="hero-content">
+                <p>Treinamento de Elite</p>
+                <h1>EDINEI LUÍS <span>HIPERTROFIA & PERFORMANCE</span></h1>
+                <p>Transforme seu corpo com o Método Movimento Integrado. Ciência e prática para resultados reais.</p>
+                <a href="#planos" class="btn">Quero começar agora</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="sobre">
+        <div class="container">
+            <div class="sobre-flex">
+                <img src="foto_perfil_edinei.jpg" alt="Edinei Luís" class="sobre-img">
+                <div class="sobre-text">
+                    <div class="section-title" style="text-align: left;">
+                        <h2>Quem é Edinei Luís</h2>
+                        <div style="margin: 0;"></div>
+                    </div>
+                    <p>Profissional de Educação Física com experiência prática em musculação, treinamento funcional e preparação física. Atuando como instrutor na Impacto Academia Fitness e na Four Fit (Cross Training).</p>
+                    <p>Minha missão é transformar vidas através do movimento, unindo força, condicionamento e longevidade. Especialista em Treinamento de Força, Potência e Biomecânica aplicada.</p>
+                    <a href="https://wa.me/5586999379233" class="btn" style="padding: 10px 25px; font-size: 0.9rem;">Falar no WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="metodo">
+        <div class="container">
+            <div class="section-title">
+                <h2>Método Movimento Integrado</h2>
+                <p>Muito além da estética. Um treino para a vida.</p>
+                <div></div>
+            </div>
+            <div class="grid-metodo">
+                <div class="card-metodo">
+                    <h3>Performance</h3>
+                    <p>Integração de HYROX e Cross Training para desenvolver força aplicada e tolerância ao esforço.</p>
+                </div>
+                <div class="card-metodo">
+                    <h3>Funcionalidade</h3>
+                    <p>Treinamento pautado nos padrões naturais: agachar, empurrar, puxar, girar e carregar.</p>
+                </div>
+                <div class="card-metodo">
+                    <h3>Estrutura</h3>
+                    <p>Base em musculação para hipertrofia, progressão de carga e fortalecimento muscular sólido.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="planos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Escolha seu Plano</h2>
+                <p>Investimento em Saúde e Performance</p>
+                <div></div>
+            </div>
+            <div class="grid-planos">
+                <div class="plano-card">
+                    <h3>MENSAL</h3>
+                    <div class="price">R$ 130<span>/mês</span></div>
+                    <ul class="plano-list">
+                        <li>Frequência: 3x na semana</li>
+                        <li>Acesso a ficha semanal</li>
+                        <li>Acompanhamento via WhatsApp</li>
+                        <li>Correção de exercícios por vídeo</li>
+                    </ul>
+                    <a href="https://wa.me/5586999379233?text=Quero+o+plano+mensal" class="btn">Assinar Plano</a>
+                </div>
+
+                <div class="plano-card destaque">
+                    <div style="background: var(--primary); color: white; padding: 5px; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100%; border-radius: 15px 15px 0 0; font-weight: bold;">MELHOR VALOR (10% OFF)</div>
+                    <h3 style="margin-top: 20px;">ANUAL</h3>
+                    <div class="price">R$ 117<span>/mês</span></div>
+                    <p style="color: var(--text-dim); margin-bottom: 20px;">Total de R$ 1.404 em 12x</p>
+                    <ul class="plano-list">
+                        <li><strong>Frequência: 3x a 5x na semana</strong></li>
+                        <li>Acompanhamento Premium</li>
+                        <li>Avaliação Física Inclusa</li>
+                        <li>Acesso Total ao Método</li>
+                    </ul>
+                    <a href="https://wa.me/5586999379233?text=Quero+o+plano+anual" class="btn">Garantir Desconto</a>
+                </div>
+
+                <div class="plano-card">
+                    <h3>TRIMESTRAL</h3>
+                    <div class="price">R$ 126<span>/mês</span></div>
+                    <p style="color: var(--text-dim); margin-bottom: 20px;">Total de R$ 378 (10% OFF)</p>
+                    <ul class="plano-list">
+                        <li>Frequência: 4x na semana</li>
+                        <li>Acompanhamento Focado</li>
+                        <li>Ficha de Treino Personalizada</li>
+                        <li>Suporte para dúvidas</li>
+                    </ul>
+                    <a href="https://wa.me/5586999379233?text=Quero+o+plano+trimestral" class="btn">Assinar Plano</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.instagram.com/edineiluis" target="_blank">Instagram</a>
+                <a href="https://wa.me/5586999379233" target="_blank">WhatsApp</a>
+            </div>
+            <p>&copy; 2024 Edinei Luís - Movimento Integrado. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
